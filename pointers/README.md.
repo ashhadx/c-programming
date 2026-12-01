@@ -1,0 +1,11 @@
+# Pointers in C
+
+Programs and exercises exploring pointers and memory addresses.
+
+## Topics
+- Pointer declaration
+- Address operator (&)
+- Dereference operator (*)
+- Pointers and variables
+- Pointers and arrays
+- Pointers and functions
